@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "verified_date": "2026-12-24",
+  "policies": {
+    "volume_boundary_source": "nichibunken_iwanami_aligned",
+    "kanji_odoriji_style": "keep_kanji_with_noma",
+    "kana_orthography": "preserve_nijl",
+    "strip_variant_notes": true
+  },
+  "gaiji_replacements": [
+    {
+      "number": 16,
+      "field": "kotobagaki",
+      "before": "■子内親王",
+      "after": "禖子内親王",
+      "source": "岩波文庫"
+    },
+    {
+      "number": 150,
+      "field": "author",
+      "before": "尚侍藤原■子朝臣",
+      "after": "尚侍藤原頊子朝臣",
+      "source": "岩波文庫"
+    },
+    {
+      "number": 401,
+      "field": "kotobagaki",
+      "before": "■子内親王",
+      "after": "禖子内親王",
+      "source": "岩波文庫"
+    },
+    {
+      "number": 730,
+      "field": "kotobagaki",
+      "before": "晴後青山臨■近",
+      "after": "晴後青山臨牖近",
+      "source": "岩波文庫"
+    },
+    {
+      "number": 954,
+      "field": "author",
+      "before": "尚侍藤原■子朝臣",
+      "after": "尚侍藤原頊子朝臣",
+      "source": "岩波文庫"
+    },
+    {
+      "number": 1709,
+      "field": "author",
+      "before": "尚侍藤原■子朝臣",
+      "after": "尚侍藤原頊子朝臣",
+      "source": "岩波文庫"
+    },
+    {
+      "number": 2663,
+      "field": "kotobagaki",
+      "before": "採薪及菓■",
+      "after": "採薪及菓蓏",
+      "source": "岩波文庫"
+    }
+  ],
+  "kotobagaki_odoriji_overrides": [
+    {
+      "number": 328,
+      "before": "人＋＋",
+      "after": "人々",
+      "reason": "漢字1字反復（々）"
+    },
+    {
+      "number": 1516,
+      "before": "思ひいつ＋＋",
+      "after": "思ひいつ思ひいつ",
+      "reason": "岩波文庫: 思ひいづ思ひいづ（4文字反復・NIJL仮名遣い維持）"
+    },
+    {
+      "number": 1567,
+      "before": "夜な＋＋",
+      "after": "夜な夜な",
+      "reason": "漢字＋仮名反復"
+    },
+    {
+      "number": 2267,
+      "before": "おや＋＋",
+      "after": "おやおや",
+      "reason": "岩波文庫: 親親（2文字反復・NIJL表記維持）"
+    },
+    {
+      "number": 2375,
+      "before": "折＋＋",
+      "after": "折々",
+      "reason": "漢字1字反復（々）"
+    }
+  ],
+  "waka_odoriji_3char_exceptions": [
+    {
+      "number": 47,
+      "before": "あさな＋＋",
+      "after": "あさなあさな"
+    },
+    {
+      "number": 167,
+      "before": "またせ＋＋て",
+      "after": "またせまたせて"
+    },
+    {
+      "number": 291,
+      "before": "おしみ＋＋て",
+      "after": "おしみおしみて"
+    },
+    {
+      "number": 1757,
+      "before": "ひとり＋＋か",
+      "after": "ひとりひとりか"
+    },
+    {
+      "number": 2342,
+      "before": "あはれ＋＋と",
+      "after": "あはれあはれと"
+    }
+  ],
+  "author_empty_keep_explicit": [
+    {
+      "number": 1391,
+      "reason": "岩波文庫で作者表記なし・日文研999（前歌#1390院御製と不整合のため安全側で空欄維持）"
+    },
+    {
+      "number": 2338,
+      "reason": "夢歌（信実朝臣の夢中歌・岩波文庫も作者表記なし）"
+    },
+    {
+      "number": 2465,
+      "reason": "夢歌（小侍従の夢中歌・岩波文庫も作者表記なし）"
+    },
+    {
+      "number": 2784,
+      "reason": "熊野権現の託宣返歌（岩波文庫も作者表記なし）"
+    }
+  ],
+  "author_empty_inherit_c_confirmed": [
+    1104,
+    1587,
+    2350,
+    2489,
+    2631,
+    2635,
+    2659,
+    2660
+  ]
+}

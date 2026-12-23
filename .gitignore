@@ -1,0 +1,16 @@
+# 日文研ローカル参照キャッシュ（照合専用・リポジトリ非収録）
+data/reference/
+
+# 取得時の生JSONL（fetch_gyokuyoshu.pyで再取得可能）
+data/gyokuyoshu_raw.jsonl
+
+# Python生成物
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# OS / エディタ一時ファイル
+.DS_Store
+*.swp
