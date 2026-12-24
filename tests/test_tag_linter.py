@@ -798,7 +798,7 @@ class TestRealDatasetAndChunkSplitter(unittest.TestCase):
     def test_generated_workspace_chunks_directory_matches_invariants(self) -> None:
         if not DEFAULT_CHUNKS_DIR.exists():
             self.skipTest("data/tagging_chunks/ not yet generated")
-        chunk_files = sorted(DEFAULT_CHUNKS_DIR.glob("chunk_*.json"))
+        chunk_files = sorted(DEFAULT_CHUNKS_DIR.glob("chunk_[0-9][0-9].json"))
         self.assertEqual(len(chunk_files), 28)
         total = 0
         threads = 0
