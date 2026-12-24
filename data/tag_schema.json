@@ -1,0 +1,326 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gyokuyoshu-bot.local/schemas/poem_tags.schema.json",
+  "title": "玉葉和歌集Bot 抽選対象ユニット タグデータスキーマ",
+  "description": "data/gyokuyoshu_clean.json の抽選対象ユニット（is_selectable == true の全2,732件。贈答スレッド68組は親歌番号をキーとして親子セットで評価）に対する季節・時間帯・歳時イベントタグの厳格スキーマ定義。",
+  "type": "array",
+  "items": {
+    "$ref": "#/$defs/TagRecord"
+  },
+  "$defs": {
+    "SpecificSeason": {
+      "type": "string",
+      "enum": ["spring", "summer", "autumn", "winter"]
+    },
+    "SpecificTimeSlot": {
+      "type": "string",
+      "enum": ["dawn", "morning", "day", "evening", "night"]
+    },
+    "EventId": {
+      "type": "string",
+      "enum": [
+        "ganjitsu",
+        "risshun",
+        "nenohi",
+        "wakana",
+        "sangatsujin",
+        "koromogae",
+        "tango",
+        "natsubarae",
+        "risshu",
+        "tanabata",
+        "jugoya",
+        "jusanya",
+        "choyo",
+        "kugatsujin",
+        "seibo",
+        "joya"
+      ]
+    },
+    "TagRecord": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "number",
+        "seasons",
+        "time_slots",
+        "events",
+        "event_evidence"
+      ],
+      "properties": {
+        "number": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2800,
+          "description": "抽選対象ユニット（単独歌または贈答スレッド親歌）の歌番号。"
+        },
+        "seasons": {
+          "description": "[\"any\"] または [\"spring\", \"summer\", \"autumn\", \"winter\"] の空でない部分集合（重複・any混在禁止）。",
+          "oneOf": [
+            {
+              "const": ["any"]
+            },
+            {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 4,
+              "uniqueItems": true,
+              "items": {
+                "$ref": "#/$defs/SpecificSeason"
+              }
+            }
+          ]
+        },
+        "time_slots": {
+          "description": "[\"any\"] または [\"dawn\", \"morning\", \"day\", \"evening\", \"night\"] の空でない部分集合（重複・any混在禁止）。",
+          "oneOf": [
+            {
+              "const": ["any"]
+            },
+            {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 5,
+              "uniqueItems": true,
+              "items": {
+                "$ref": "#/$defs/SpecificTimeSlot"
+              }
+            }
+          ]
+        },
+        "events": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/EventId"
+          },
+          "description": "0個以上の許可歳時イベントID。イベント歌は対象日以外には投稿しない排他制御に使用する。"
+        },
+        "event_evidence": {
+          "type": ["string", "null"],
+          "description": "events が非空の場合は当該歌（または贈答子歌・左注）の詞書・和歌本文・左注中に実在する根拠語句を必ず記載。events が空の場合は null。"
+        },
+        "time_override_reason": {
+          "type": ["string", "null"],
+          "description": "本文に明確な時間帯語があるにもかかわらず time_slots == [\"any\"] とする場合の理由メモ（任意・Linter警告抑制用）。"
+        }
+      },
+      "if": {
+        "properties": {
+          "events": {
+            "type": "array",
+            "minItems": 1
+          }
+        },
+        "required": ["events"]
+      },
+      "then": {
+        "properties": {
+          "event_evidence": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "event_evidence": {
+            "type": "null"
+          }
+        }
+      }
+    }
+  },
+  "x-gyokuyoshu": {
+    "schema_version": "1.0.0",
+    "dataset_expectations": {
+      "total_poems": 2800,
+      "selectable_units": 2732,
+      "reply_poems": 68,
+      "default_chunk_size": 100,
+      "expected_chunk_count": 28
+    },
+    "seasons": {
+      "any_value": "any",
+      "specific_values": ["spring", "summer", "autumn", "winter"]
+    },
+    "time_slots": {
+      "any_value": "any",
+      "specific_values": ["dawn", "morning", "day", "evening", "night"],
+      "jst_ranges": {
+        "dawn": "04:00-06:59",
+        "morning": "07:00-10:59",
+        "day": "11:00-15:59",
+        "evening": "16:00-18:59",
+        "night": "19:00-03:59",
+        "any": "00:00-23:59"
+      },
+      "excessive_slot_warning_threshold": 4
+    },
+    "events": {
+      "ganjitsu": {
+        "label": "元日・正月",
+        "calendar_rule": "gregorian_and_lunar",
+        "schedule": "新暦1月1日 ＋ 旧暦1月1日"
+      },
+      "risshun": {
+        "label": "立春",
+        "calendar_rule": "solar_term",
+        "schedule": "立春日（JST）"
+      },
+      "nenohi": {
+        "label": "子日",
+        "calendar_rule": "gregorian_and_lunar",
+        "schedule": "新暦1月最初の子の日 ＋ 旧暦1月最初の子の日"
+      },
+      "wakana": {
+        "label": "若菜・人日",
+        "calendar_rule": "gregorian_and_lunar",
+        "schedule": "新暦1月7日 ＋ 旧暦1月7日"
+      },
+      "sangatsujin": {
+        "label": "三月尽・暮春",
+        "calendar_rule": "gregorian_and_lunar",
+        "schedule": "新暦3月31日 ＋ 旧暦3月晦日"
+      },
+      "koromogae": {
+        "label": "更衣",
+        "calendar_rule": "gregorian_and_lunar",
+        "schedule": "新暦4月1日 ＋ 旧暦4月1日"
+      },
+      "tango": {
+        "label": "端午・あやめ",
+        "calendar_rule": "gregorian_and_lunar",
+        "schedule": "新暦5月5日 ＋ 旧暦5月5日"
+      },
+      "natsubarae": {
+        "label": "夏祓・六月晦日",
+        "calendar_rule": "gregorian_and_lunar",
+        "schedule": "新暦6月30日 ＋ 旧暦6月晦日"
+      },
+      "risshu": {
+        "label": "立秋",
+        "calendar_rule": "solar_term",
+        "schedule": "立秋日（JST）"
+      },
+      "tanabata": {
+        "label": "七夕",
+        "calendar_rule": "gregorian_and_lunar",
+        "schedule": "新暦7月7日 ＋ 旧暦7月7日"
+      },
+      "jugoya": {
+        "label": "十五夜・中秋の名月",
+        "calendar_rule": "lunar_only",
+        "schedule": "旧暦8月15日"
+      },
+      "jusanya": {
+        "label": "十三夜",
+        "calendar_rule": "lunar_only",
+        "schedule": "旧暦9月13日"
+      },
+      "choyo": {
+        "label": "重陽・菊",
+        "calendar_rule": "gregorian_and_lunar",
+        "schedule": "新暦9月9日 ＋ 旧暦9月9日"
+      },
+      "kugatsujin": {
+        "label": "九月尽・暮秋",
+        "calendar_rule": "gregorian_and_lunar",
+        "schedule": "新暦9月30日 ＋ 旧暦9月晦日"
+      },
+      "seibo": {
+        "label": "歳暮",
+        "calendar_rule": "gregorian_and_lunar",
+        "schedule": "新暦12月20〜30日 ＋ 旧暦12月20日〜晦日前日"
+      },
+      "joya": {
+        "label": "除夜・大晦日",
+        "calendar_rule": "gregorian_and_lunar",
+        "schedule": "新暦12月31日 ＋ 旧暦12月晦日"
+      }
+    },
+    "seasonal_category_requirements": {
+      "春歌上": "spring",
+      "春歌下": "spring",
+      "夏歌": "summer",
+      "秋歌上": "autumn",
+      "秋歌下": "autumn",
+      "冬歌": "winter"
+    },
+    "strong_time_keywords": {
+      "dawn": [
+        "暁",
+        "あかつき",
+        "有明",
+        "ありあけ",
+        "曙",
+        "あけほの",
+        "あけぼの",
+        "明ほの",
+        "東雲",
+        "しののめ",
+        "しのゝめ",
+        "明かた",
+        "明方",
+        "夜明",
+        "よあけ"
+      ],
+      "morning": [
+        "今朝",
+        "朝ほらけ",
+        "朝ぼらけ",
+        "あさほらけ",
+        "朝け",
+        "あさけ",
+        "朝露",
+        "朝霧",
+        "朝風",
+        "朝霞"
+      ],
+      "evening": [
+        "夕暮",
+        "夕くれ",
+        "夕ぐれ",
+        "ゆふくれ",
+        "夕闇",
+        "夕やみ",
+        "ゆふやみ",
+        "夕日",
+        "ゆふひ",
+        "夕へ",
+        "夕べ",
+        "ゆふへ",
+        "夕霧",
+        "夕露",
+        "夕風",
+        "夕嵐",
+        "日暮",
+        "ひくれ",
+        "たそかれ",
+        "黄昏",
+        "入日",
+        "暮かた",
+        "暮方"
+      ],
+      "night": [
+        "よもすから",
+        "よもすがら",
+        "夜もすから",
+        "夜もすがら",
+        "夜すから",
+        "さ夜",
+        "小夜",
+        "夜半",
+        "夜ふかく",
+        "夜深",
+        "夜中",
+        "夜なか",
+        "今宵",
+        "こよひ",
+        "夜寒",
+        "夜風",
+        "夜嵐"
+      ]
+    }
+  }
+}

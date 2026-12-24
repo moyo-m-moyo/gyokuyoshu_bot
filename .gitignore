@@ -4,6 +4,9 @@ data/reference/
 # 取得時の生JSONL（fetch_gyokuyoshu.pyで再取得可能）
 data/gyokuyoshu_raw.jsonl
 
+# Phase 2 タグ付け用中間チャンク（prepare_tagging_chunks.pyで再生成可能）
+data/tagging_chunks/
+
 # Python生成物
 __pycache__/
 *.py[cod]
