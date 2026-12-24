@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "verified_date": "2026-12-24",
+  "source": "日文研和歌データベース（照合検証済）および岩波文庫『玉葉和歌集』",
+  "description": "NIJL元データに存在する全19か所の巻・部立境界1首前倒しズレの静的補正定義（NIJL表記形式準拠）",
+  "corrections": [
+    {
+      "number": 135,
+      "before_volume": "玉葉和歌集巻第二",
+      "before_category": "春歌下",
+      "volume": "玉葉和歌集巻第一",
+      "category": "春歌上"
+    },
+    {
+      "number": 292,
+      "before_volume": "玉葉和歌集巻第三",
+      "before_category": "夏歌",
+      "volume": "玉葉和歌集巻第二",
+      "category": "春歌下"
+    },
+    {
+      "number": 448,
+      "before_volume": "玉葉和歌集巻第四",
+      "before_category": "秋歌上",
+      "volume": "玉葉和歌集巻第三",
+      "category": "夏歌"
+    },
+    {
+      "number": 628,
+      "before_volume": "玉葉和歌集巻第五",
+      "before_category": "秋歌下",
+      "volume": "玉葉和歌集巻第四",
+      "category": "秋歌上"
+    },
+    {
+      "number": 834,
+      "before_volume": "玉葉和歌集巻第六",
+      "before_category": "冬歌",
+      "volume": "玉葉和歌集巻第五",
+      "category": "秋歌下"
+    },
+    {
+      "number": 1037,
+      "before_volume": "玉葉和歌集巻第七",
+      "before_category": "賀歌",
+      "volume": "玉葉和歌集巻第六",
+      "category": "冬歌"
+    },
+    {
+      "number": 1104,
+      "before_volume": "玉葉和歌集巻第八",
+      "before_category": "旅歌",
+      "volume": "玉葉和歌集巻第七",
+      "category": "賀歌"
+    },
+    {
+      "number": 1247,
+      "before_volume": "玉葉和歌集巻第九",
+      "before_category": "恋歌一",
+      "volume": "玉葉和歌集巻第八",
+      "category": "旅歌"
+    },
+    {
+      "number": 1362,
+      "before_volume": "玉葉和歌集巻第十",
+      "before_category": "恋歌二",
+      "volume": "玉葉和歌集巻第九",
+      "category": "恋歌一"
+    },
+    {
+      "number": 1487,
+      "before_volume": "玉葉和歌集巻第十一",
+      "before_category": "恋歌三",
+      "volume": "玉葉和歌集巻第十",
+      "category": "恋歌二"
+    },
+    {
+      "number": 1609,
+      "before_volume": "玉葉和歌集巻第十二",
+      "before_category": "恋歌四",
+      "volume": "玉葉和歌集巻第十一",
+      "category": "恋歌三"
+    },
+    {
+      "number": 1728,
+      "before_volume": "玉葉和歌集巻第十三",
+      "before_category": "恋歌五",
+      "volume": "玉葉和歌集巻第十二",
+      "category": "恋歌四"
+    },
+    {
+      "number": 1824,
+      "before_volume": "玉葉和歌集巻第十四",
+      "before_category": "雑歌一",
+      "volume": "玉葉和歌集巻第十三",
+      "category": "恋歌五"
+    },
+    {
+      "number": 2061,
+      "before_volume": "玉葉和歌集巻第十五",
+      "before_category": "雑歌二",
+      "volume": "玉葉和歌集巻第十四",
+      "category": "雑歌一"
+    },
+    {
+      "number": 2182,
+      "before_volume": "玉葉和歌集巻第十六",
+      "before_category": "雑歌三",
+      "volume": "玉葉和歌集巻第十五",
+      "category": "雑歌二"
+    },
+    {
+      "number": 2294,
+      "before_volume": "玉葉和歌集巻第十七",
+      "before_category": "雑歌四",
+      "volume": "玉葉和歌集巻第十六",
+      "category": "雑歌三"
+    },
+    {
+      "number": 2436,
+      "before_volume": "玉葉和歌集巻第十八",
+      "before_category": "雑歌五",
+      "volume": "玉葉和歌集巻第十七",
+      "category": "雑歌四"
+    },
+    {
+      "number": 2617,
+      "before_volume": "玉葉和歌集巻第十九",
+      "before_category": "釈教歌",
+      "volume": "玉葉和歌集巻第十八",
+      "category": "雑歌五"
+    },
+    {
+      "number": 2727,
+      "before_volume": "玉葉和歌集巻第二十",
+      "before_category": "神祇歌",
+      "volume": "玉葉和歌集巻第十九",
+      "category": "釈教歌"
+    }
+  ]
+}

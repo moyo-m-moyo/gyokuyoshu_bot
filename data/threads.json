@@ -1,0 +1,1164 @@
+{
+  "schema_version": "1.0",
+  "verified_date": "2026-12-24",
+  "source": "scripts/audit_threads.py 区分1（確定贈答歌・返歌ペア）",
+  "description": "本編2,800首における区分1の確定贈答歌スレッド68ペア（T01〜T68）の静的定義",
+  "threads": [
+    {
+      "thread_id": "T01",
+      "root": 50,
+      "replies": [
+        51
+      ],
+      "poems": [
+        50,
+        51
+      ],
+      "volume": "玉葉和歌集巻第一",
+      "category": "春歌上",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T02",
+      "root": 74,
+      "replies": [
+        75
+      ],
+      "poems": [
+        74,
+        75
+      ],
+      "volume": "玉葉和歌集巻第一",
+      "category": "春歌上",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T03",
+      "root": 158,
+      "replies": [
+        159
+      ],
+      "poems": [
+        158,
+        159
+      ],
+      "volume": "玉葉和歌集巻第二",
+      "category": "春歌下",
+      "match_rules": [
+        "先頭返歌語＋補足句（`返し、…`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T04",
+      "root": 181,
+      "replies": [
+        182
+      ],
+      "poems": [
+        181,
+        182
+      ],
+      "volume": "玉葉和歌集巻第二",
+      "category": "春歌下",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T05",
+      "root": 206,
+      "replies": [
+        207
+      ],
+      "poems": [
+        206,
+        207
+      ],
+      "volume": "玉葉和歌集巻第二",
+      "category": "春歌下",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T06",
+      "root": 262,
+      "replies": [
+        263
+      ],
+      "poems": [
+        262,
+        263
+      ],
+      "volume": "玉葉和歌集巻第二",
+      "category": "春歌下",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T07",
+      "root": 672,
+      "replies": [
+        673
+      ],
+      "poems": [
+        672,
+        673
+      ],
+      "volume": "玉葉和歌集巻第五",
+      "category": "秋歌下",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T08",
+      "root": 802,
+      "replies": [
+        803
+      ],
+      "poems": [
+        802,
+        803
+      ],
+      "volume": "玉葉和歌集巻第五",
+      "category": "秋歌下",
+      "match_rules": [
+        "前歌指示応答先頭語（`これをみて返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T09",
+      "root": 1052,
+      "replies": [
+        1053
+      ],
+      "poems": [
+        1052,
+        1053
+      ],
+      "volume": "玉葉和歌集巻第七",
+      "category": "賀歌",
+      "match_rules": [
+        "先頭返歌語（単独: `御かへし`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T10",
+      "root": 1062,
+      "replies": [
+        1063
+      ],
+      "poems": [
+        1062,
+        1063
+      ],
+      "volume": "玉葉和歌集巻第七",
+      "category": "賀歌",
+      "match_rules": [
+        "先頭返歌語（単独: `御返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T11",
+      "root": 1278,
+      "replies": [
+        1279
+      ],
+      "poems": [
+        1278,
+        1279
+      ],
+      "volume": "玉葉和歌集巻第九",
+      "category": "恋歌一",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T12",
+      "root": 1300,
+      "replies": [
+        1301
+      ],
+      "poems": [
+        1300,
+        1301
+      ],
+      "volume": "玉葉和歌集巻第九",
+      "category": "恋歌一",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T13",
+      "root": 1336,
+      "replies": [
+        1337
+      ],
+      "poems": [
+        1336,
+        1337
+      ],
+      "volume": "玉葉和歌集巻第九",
+      "category": "恋歌一",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T14",
+      "root": 1357,
+      "replies": [
+        1358
+      ],
+      "poems": [
+        1357,
+        1358
+      ],
+      "volume": "玉葉和歌集巻第九",
+      "category": "恋歌一",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T15",
+      "root": 1360,
+      "replies": [
+        1361
+      ],
+      "poems": [
+        1360,
+        1361
+      ],
+      "volume": "玉葉和歌集巻第九",
+      "category": "恋歌一",
+      "match_rules": [
+        "先頭返歌語（単独: `御返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T16",
+      "root": 1373,
+      "replies": [
+        1374
+      ],
+      "poems": [
+        1373,
+        1374
+      ],
+      "volume": "玉葉和歌集巻第十",
+      "category": "恋歌二",
+      "match_rules": [
+        "先頭返歌語（単独: `かへし`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T17",
+      "root": 1424,
+      "replies": [
+        1425
+      ],
+      "poems": [
+        1424,
+        1425
+      ],
+      "volume": "玉葉和歌集巻第十",
+      "category": "恋歌二",
+      "match_rules": [
+        "先頭返歌語（単独: `御返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T18",
+      "root": 1453,
+      "replies": [
+        1454
+      ],
+      "poems": [
+        1453,
+        1454
+      ],
+      "volume": "玉葉和歌集巻第十",
+      "category": "恋歌二",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T19",
+      "root": 1457,
+      "replies": [
+        1458
+      ],
+      "poems": [
+        1457,
+        1458
+      ],
+      "volume": "玉葉和歌集巻第十",
+      "category": "恋歌二",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T20",
+      "root": 1516,
+      "replies": [
+        1517
+      ],
+      "poems": [
+        1516,
+        1517
+      ],
+      "volume": "玉葉和歌集巻第十一",
+      "category": "恋歌三",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T21",
+      "root": 1548,
+      "replies": [
+        1549
+      ],
+      "poems": [
+        1548,
+        1549
+      ],
+      "volume": "玉葉和歌集巻第十一",
+      "category": "恋歌三",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T22",
+      "root": 1556,
+      "replies": [
+        1557
+      ],
+      "poems": [
+        1556,
+        1557
+      ],
+      "volume": "玉葉和歌集巻第十一",
+      "category": "恋歌三",
+      "match_rules": [
+        "先頭返歌語（単独: `御返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T23",
+      "root": 1574,
+      "replies": [
+        1575
+      ],
+      "poems": [
+        1574,
+        1575
+      ],
+      "volume": "玉葉和歌集巻第十一",
+      "category": "恋歌三",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T24",
+      "root": 1604,
+      "replies": [
+        1605
+      ],
+      "poems": [
+        1604,
+        1605
+      ],
+      "volume": "玉葉和歌集巻第十一",
+      "category": "恋歌三",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T25",
+      "root": 1608,
+      "replies": [
+        1609
+      ],
+      "poems": [
+        1608,
+        1609
+      ],
+      "volume": "玉葉和歌集巻第十一",
+      "category": "恋歌三",
+      "match_rules": [
+        "先頭返歌語（単独: `御返し`）"
+      ],
+      "raw_volume_boundary_crossed": true
+    },
+    {
+      "thread_id": "T26",
+      "root": 1613,
+      "replies": [
+        1614
+      ],
+      "poems": [
+        1613,
+        1614
+      ],
+      "volume": "玉葉和歌集巻第十二",
+      "category": "恋歌四",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T27",
+      "root": 1618,
+      "replies": [
+        1619
+      ],
+      "poems": [
+        1618,
+        1619
+      ],
+      "volume": "玉葉和歌集巻第十二",
+      "category": "恋歌四",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T28",
+      "root": 1620,
+      "replies": [
+        1621
+      ],
+      "poems": [
+        1620,
+        1621
+      ],
+      "volume": "玉葉和歌集巻第十二",
+      "category": "恋歌四",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T29",
+      "root": 1623,
+      "replies": [
+        1624
+      ],
+      "poems": [
+        1623,
+        1624
+      ],
+      "volume": "玉葉和歌集巻第十二",
+      "category": "恋歌四",
+      "match_rules": [
+        "先頭返歌語（単独: `御返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T30",
+      "root": 1654,
+      "replies": [
+        1655
+      ],
+      "poems": [
+        1654,
+        1655
+      ],
+      "volume": "玉葉和歌集巻第十二",
+      "category": "恋歌四",
+      "match_rules": [
+        "先頭返歌語＋補足句（`返し、…`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T31",
+      "root": 1666,
+      "replies": [
+        1667
+      ],
+      "poems": [
+        1666,
+        1667
+      ],
+      "volume": "玉葉和歌集巻第十二",
+      "category": "恋歌四",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T32",
+      "root": 1689,
+      "replies": [
+        1690
+      ],
+      "poems": [
+        1689,
+        1690
+      ],
+      "volume": "玉葉和歌集巻第十二",
+      "category": "恋歌四",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T33",
+      "root": 1759,
+      "replies": [
+        1760
+      ],
+      "poems": [
+        1759,
+        1760
+      ],
+      "volume": "玉葉和歌集巻第十三",
+      "category": "恋歌五",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T34",
+      "root": 1898,
+      "replies": [
+        1899
+      ],
+      "poems": [
+        1898,
+        1899
+      ],
+      "volume": "玉葉和歌集巻第十四",
+      "category": "雑歌一",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T35",
+      "root": 1918,
+      "replies": [
+        1919
+      ],
+      "poems": [
+        1918,
+        1919
+      ],
+      "volume": "玉葉和歌集巻第十四",
+      "category": "雑歌一",
+      "match_rules": [
+        "先頭返歌語＋補足句（`御返し、…`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T36",
+      "root": 1963,
+      "replies": [
+        1964
+      ],
+      "poems": [
+        1963,
+        1964
+      ],
+      "volume": "玉葉和歌集巻第十四",
+      "category": "雑歌一",
+      "match_rules": [
+        "先頭返歌語（単独: `御返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T37",
+      "root": 1971,
+      "replies": [
+        1972
+      ],
+      "poems": [
+        1971,
+        1972
+      ],
+      "volume": "玉葉和歌集巻第十四",
+      "category": "雑歌一",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T38",
+      "root": 1992,
+      "replies": [
+        1993
+      ],
+      "poems": [
+        1992,
+        1993
+      ],
+      "volume": "玉葉和歌集巻第十四",
+      "category": "雑歌一",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T39",
+      "root": 1999,
+      "replies": [
+        2000
+      ],
+      "poems": [
+        1999,
+        2000
+      ],
+      "volume": "玉葉和歌集巻第十四",
+      "category": "雑歌一",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T40",
+      "root": 2027,
+      "replies": [
+        2028
+      ],
+      "poems": [
+        2027,
+        2028
+      ],
+      "volume": "玉葉和歌集巻第十四",
+      "category": "雑歌一",
+      "match_rules": [
+        "先頭返歌語（単独: `御返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T41",
+      "root": 2047,
+      "replies": [
+        2048
+      ],
+      "poems": [
+        2047,
+        2048
+      ],
+      "volume": "玉葉和歌集巻第十四",
+      "category": "雑歌一",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T42",
+      "root": 2052,
+      "replies": [
+        2053
+      ],
+      "poems": [
+        2052,
+        2053
+      ],
+      "volume": "玉葉和歌集巻第十四",
+      "category": "雑歌一",
+      "match_rules": [
+        "前歌指示応答先頭語（`此歌の返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T43",
+      "root": 2077,
+      "replies": [
+        2078
+      ],
+      "poems": [
+        2077,
+        2078
+      ],
+      "volume": "玉葉和歌集巻第十五",
+      "category": "雑歌二",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T44",
+      "root": 2177,
+      "replies": [
+        2178
+      ],
+      "poems": [
+        2177,
+        2178
+      ],
+      "volume": "玉葉和歌集巻第十五",
+      "category": "雑歌二",
+      "match_rules": [
+        "先頭返歌語（単独: `御返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T45",
+      "root": 2241,
+      "replies": [
+        2242
+      ],
+      "poems": [
+        2241,
+        2242
+      ],
+      "volume": "玉葉和歌集巻第十六",
+      "category": "雑歌三",
+      "match_rules": [
+        "前歌指示応答先頭語（`此返事に`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T46",
+      "root": 2277,
+      "replies": [
+        2278
+      ],
+      "poems": [
+        2277,
+        2278
+      ],
+      "volume": "玉葉和歌集巻第十六",
+      "category": "雑歌三",
+      "match_rules": [
+        "先頭返歌語（単独: `御返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T47",
+      "root": 2279,
+      "replies": [
+        2280
+      ],
+      "poems": [
+        2279,
+        2280
+      ],
+      "volume": "玉葉和歌集巻第十六",
+      "category": "雑歌三",
+      "match_rules": [
+        "先頭返歌語（単独: `御返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T48",
+      "root": 2287,
+      "replies": [
+        2288
+      ],
+      "poems": [
+        2287,
+        2288
+      ],
+      "volume": "玉葉和歌集巻第十六",
+      "category": "雑歌三",
+      "match_rules": [
+        "先頭返歌語（単独: `御返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T49",
+      "root": 2289,
+      "replies": [
+        2290
+      ],
+      "poems": [
+        2289,
+        2290
+      ],
+      "volume": "玉葉和歌集巻第十六",
+      "category": "雑歌三",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T50",
+      "root": 2316,
+      "replies": [
+        2317
+      ],
+      "poems": [
+        2316,
+        2317
+      ],
+      "volume": "玉葉和歌集巻第十七",
+      "category": "雑歌四",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T51",
+      "root": 2318,
+      "replies": [
+        2319
+      ],
+      "poems": [
+        2318,
+        2319
+      ],
+      "volume": "玉葉和歌集巻第十七",
+      "category": "雑歌四",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T52",
+      "root": 2327,
+      "replies": [
+        2328
+      ],
+      "poems": [
+        2327,
+        2328
+      ],
+      "volume": "玉葉和歌集巻第十七",
+      "category": "雑歌四",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T53",
+      "root": 2338,
+      "replies": [
+        2339
+      ],
+      "poems": [
+        2338,
+        2339
+      ],
+      "volume": "玉葉和歌集巻第十七",
+      "category": "雑歌四",
+      "match_rules": [
+        "前歌指示応答先頭語（`此歌をきゝて`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T54",
+      "root": 2343,
+      "replies": [
+        2344
+      ],
+      "poems": [
+        2343,
+        2344
+      ],
+      "volume": "玉葉和歌集巻第十七",
+      "category": "雑歌四",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T55",
+      "root": 2365,
+      "replies": [
+        2366
+      ],
+      "poems": [
+        2365,
+        2366
+      ],
+      "volume": "玉葉和歌集巻第十七",
+      "category": "雑歌四",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T56",
+      "root": 2371,
+      "replies": [
+        2372
+      ],
+      "poems": [
+        2371,
+        2372
+      ],
+      "volume": "玉葉和歌集巻第十七",
+      "category": "雑歌四",
+      "match_rules": [
+        "先頭返歌語（単独: `御返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T57",
+      "root": 2389,
+      "replies": [
+        2390
+      ],
+      "poems": [
+        2389,
+        2390
+      ],
+      "volume": "玉葉和歌集巻第十七",
+      "category": "雑歌四",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T58",
+      "root": 2402,
+      "replies": [
+        2403
+      ],
+      "poems": [
+        2402,
+        2403
+      ],
+      "volume": "玉葉和歌集巻第十七",
+      "category": "雑歌四",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T59",
+      "root": 2404,
+      "replies": [
+        2405
+      ],
+      "poems": [
+        2404,
+        2405
+      ],
+      "volume": "玉葉和歌集巻第十七",
+      "category": "雑歌四",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T60",
+      "root": 2427,
+      "replies": [
+        2428
+      ],
+      "poems": [
+        2427,
+        2428
+      ],
+      "volume": "玉葉和歌集巻第十七",
+      "category": "雑歌四",
+      "match_rules": [
+        "先頭返歌語（単独: `御返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T61",
+      "root": 2438,
+      "replies": [
+        2439
+      ],
+      "poems": [
+        2438,
+        2439
+      ],
+      "volume": "玉葉和歌集巻第十八",
+      "category": "雑歌五",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T62",
+      "root": 2450,
+      "replies": [
+        2451
+      ],
+      "poems": [
+        2450,
+        2451
+      ],
+      "volume": "玉葉和歌集巻第十八",
+      "category": "雑歌五",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T63",
+      "root": 2452,
+      "replies": [
+        2453
+      ],
+      "poems": [
+        2452,
+        2453
+      ],
+      "volume": "玉葉和歌集巻第十八",
+      "category": "雑歌五",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T64",
+      "root": 2470,
+      "replies": [
+        2471
+      ],
+      "poems": [
+        2470,
+        2471
+      ],
+      "volume": "玉葉和歌集巻第十八",
+      "category": "雑歌五",
+      "match_rules": [
+        "先頭返歌語（単独: `かへし`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T65",
+      "root": 2475,
+      "replies": [
+        2476
+      ],
+      "poems": [
+        2475,
+        2476
+      ],
+      "volume": "玉葉和歌集巻第十八",
+      "category": "雑歌五",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T66",
+      "root": 2484,
+      "replies": [
+        2485
+      ],
+      "poems": [
+        2484,
+        2485
+      ],
+      "volume": "玉葉和歌集巻第十八",
+      "category": "雑歌五",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T67",
+      "root": 2551,
+      "replies": [
+        2552
+      ],
+      "poems": [
+        2551,
+        2552
+      ],
+      "volume": "玉葉和歌集巻第十八",
+      "category": "雑歌五",
+      "match_rules": [
+        "先頭返歌語（単独: `返し`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    },
+    {
+      "thread_id": "T68",
+      "root": 2783,
+      "replies": [
+        2784
+      ],
+      "poems": [
+        2783,
+        2784
+      ],
+      "volume": "玉葉和歌集巻第二十",
+      "category": "神祇歌",
+      "match_rules": [
+        "先頭返歌語＋補足句（`御かへし、…`）"
+      ],
+      "raw_volume_boundary_crossed": false
+    }
+  ]
+}
