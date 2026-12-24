@@ -1,0 +1,5 @@
+{
+  "name": "gyokuyoshu-bot-worker",
+  "private": true,
+  "type": "module"
+}
